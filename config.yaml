@@ -1,0 +1,31 @@
+# Environmental variables by category, with the labels used in the figures and tables
+variables:
+  Soil:
+    soilTemp: Soil temperature
+    soilMoisture: Soil moisture
+    soilInWaterpH: Soil pH
+    organicCPercent: Soil organic carbon
+    CNratio: Soil C:N ratio
+  Climate:
+    t2m_12mo_c: Air temperature (12 mo)
+    precip_12mo_mm: Precipitation (12 mo)
+  Topography:
+    elev_m: Elevation
+    slope_deg: Slope
+  Vegetation:
+    npp_year_gc_m2: Annual NPP
+
+# EC composition
+clr_min_prevalence: 0.5  # keep ECs detected in at least this share of samples
+clr_pseudocount: 0.05    # added to every count before the CLR transform
+
+# Network and DPClusO clusters
+n_axes: 10               # PCA axes used for the distances
+k: 9                     # neighbours in the mutual k-NN network
+din: 0.5                 # minimum cluster density
+cpin: 0.5                # minimum cluster property
+min_cluster_size: 3      # smaller clusters are dropped
+
+# Permutation tests
+n_permutations: 9999
+random_state: 42
